@@ -14,6 +14,7 @@
 | Version | Date | Description | Author |
 | :--- | :--- | :--- | :--- |
 | v1.0.0 | 2026-12-17 | Initial release | @harrisonkong |
+| v1.0.1 | 2026-12-18 | Documentation correction | @harrisonkong |
 
 ## MINIMUM REQUIREMENTS
 
@@ -148,17 +149,17 @@ In the following tables, `lhs` refers to the left-hand operand and `rhs` refers 
 | `¶+=¶` | Append, with preceding and terminating newline character |
 
 
-### Newline Insertion Operators (Non-Mutating)
+### Unary Newline Insertion Operators (Mutating)
 
 | Operator | Description |
 | -------- | :----------- |
 | `++¶` | Append newline character |
 | `¶++` | Prepend newline character |
-| `<>++¶` | Append newline character if original string is empty |
-| `<->++¶` | Append newline character if original string is not empty |
-| `<->¶++` | Prepend newline character if original string is not empty |
+| `<>++¶` | Append newline character if string is empty |
+| `<->++¶` | Append newline character if string is not empty |
+| `<->¶++` | Prepend newline character if string is not empty |
 
-### Non-Mutating String Operators
+### Unary Newline Insertion Operators (Non-mutating)
 
 | Operator | Description |
 | -------- | ----------- |

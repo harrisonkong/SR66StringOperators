@@ -54,7 +54,7 @@
  In the following tables, `lhs` refers to the left-hand operand
  and `rhs` refers to the right-hand operand.
  
- String Append Operators (Non-Mutating)
+ String Append Operators (Mutating)
  --------------------------------------
  ||+=           Append with preceding space
  <->||+=        Append, with preceding space if original string is not empty
@@ -67,16 +67,16 @@
  +=¶            Append with terminating newline character
  ¶+=¶           Append, with preceding and terminating newline character
 
- Newline Insertion Operators (Mutating)
- --------------------------------------
+ Unary Newline Insertion Operators (Mutating)
+ --------------------------------------------
  ++¶            Append newline character
  ¶++            Prepend newline character
- <>++¶          Append newline character if original string is empty
- <->++¶         Append newline character if original string is not empty
- <->¶++         Prepend newline character if original string is not empty
+ <>++¶          Append newline character if string is empty
+ <->++¶         Append newline character if string is not empty
+ <->¶++         Prepend newline character if string is not empty
 
- Newline Insertion Operators (Non-Mutating)
- ------------------------------------------
+ Unary Newline Insertion Operators (Non-Mutating)
+ ------------------------------------------------
  +¶             Return string with terminating newline character
  ¶+             Return string with preceding newline character
  
